@@ -1,0 +1,16 @@
+create table if not exists policy_job_description_alignment(
+alignment_id bigint not null,
+job_id bigint null,
+business_unit varchar(255) null,
+aligned_role_title varchar(255) null,
+competency_frameork varchar(255) null,
+performance_level varchar(255) null,
+salary_band_code varchar(255) null,
+carrer_path_mapping varchar(255) null,
+internal_benchmark_score varchar(255) null,
+external_market_score varchar(255) null,
+alignment_reviewed_by varchar(255) null,
+alignment_reviewed_string varchar(255) null,
+approval_status varchar(255) null,
+approved_by varchar(255) null,
+constraint policy_job_description_alignment_pk primary key(alignment_id));

@@ -1,0 +1,15 @@
+create table if not exists policy_job_description(
+job_id bigint not null,
+job_code varchar(255) null,
+job_title varchar(255) null,
+job_family varchar(255) null,
+job_level varchar(255) null,
+department varchar(255) null,
+location_type varchar(255) null,
+employment_type varchar(255) null,
+reporting_manager_role varchar(255) null,
+key_responsibilities varchar(255) null,
+required_skills varchar(255) null,
+minimum_experience_years bigint null,
+education_requirement varchar(255) null,
+constraint policy_job_description_pk primary key(job_id));
